@@ -29,13 +29,28 @@ main {
 
 .gallery .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-  gap: 15px;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+
+.gallery figure {
+  margin: 0;
 }
 
 .gallery img {
   width: 100%;
+  height: 200px;
+  object-fit: cover;
   border-radius: 8px;
+  display: block;
+}
+
+.gallery figcaption {
+  text-align: center;
+  font-size: 0.9rem;
+  padding: 6px 4px;
+  color: #333;
 }
 
 form input, form textarea {
@@ -63,3 +78,4 @@ footer {
   color: #fff;
   margin-top: 20px;
 }
+
